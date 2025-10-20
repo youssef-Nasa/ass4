@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.home {
+    /* 
+    height: 100vh; */
+    background-image: url(https://scontent.fcai20-1.fna.fbcdn.net/v/t39.30808-6/486612751_3982394748698646_2964176972809698837_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=86c6b0&_nc_ohc=YsbfhJPfBzAQ7kNvwEMWM-N&_nc_oc=Adld1PcpBx3ANogBmJRsi24f5ioLFW9lcn3feh-uI0GzzKtV76L874keMYCu5lcYBG8&_nc_zt=23&_nc_ht=scontent.fcai20-1.fna&_nc_gid=GIHOi0KGF2Ak7MO0cDuKIQ&oh=00_AffZh9va4KCDFJ4bdxzPUmxpaR6H9_N9kZ3ENe38bzFekw&oe=68FBDA0F);
+    background-size: cover;
+    background-position: center;
+}
+
+.home::after {
+    content: "";
+    background-color: #000000bc;
+    position: absolute;
+    z-index: 1;
+    height: 100vh;
+    width: 100%;
+    top: 0;
+
+}
+
+.container {
+    margin: auto;
+    width: 80%;
+
+}
+
+.navbar-wrapper {
+    border-bottom: .8px rgba(128, 128, 128, 0.566) solid;
+    padding: 30px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: color .7s;
+}
+
+.navbar-wrapper:hover {
+    background-color: #333333;
+}
+
+.navbar {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #FF305B;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    column-gap: 30px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: inherit;
+    transition: color .7s;
+}
+
+ul li a#home {
+    color: #FF305B;
+}
+
+ul li a:hover {
+    color: #FF305B;
+}
+
+.text {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-size: 24px;
+
+}
+
+.text h1 {
+    color: #FF305B;
+    margin-top: 10px;
+}
+
+.text p#pro {
+    transition: margin-left 1s;
+}
+
+.text p#pro::after {
+    content: "";
+    width: 2;
+    height: 30px;
+    position: absolute;
+    background-color: beige;
+    margin-left: 10px;
+
+}
+
+
+
+.text:hover p#pro {
+    margin-left: 50px;
+
+
+}
+
+@media and (min-width:500px) {
+    .h2 {
+        width: 100%;
+    }
+
+    ul {
+        flex-wrap: wrap;
+    }
+}
